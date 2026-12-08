@@ -2,6 +2,39 @@
 
 Brief information what was added, removed or changed each day to keep track.
 
+## 08/12/2016
+
+### Added
+
+- IBMPlexMono-regular.ttf
+- IBMPlexSans-variable.ttf
+- footer.html
+- footer.js
+
+### Changed
+
+- style.css
+    - Added IBM Plex Mono and IBM Plex Sans fonts
+    - Fixed typography
+    - Changed board style
+    - Added title
+- navbar.html
+    - changed button order
+- kaijakka.png
+- board/index.html
+    - Changed from h3 to p
+    - Changed classes
+    - Fixed incorrect role in 2021
+    - Added 2016 board
+- all index.html
+    - Added footer component
+    - Added footer.js script
+
+### Removed
+
+- Inconsolata-Bold.ttf
+
+
 ## 25/8/2026
 
 ### Added

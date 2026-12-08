@@ -1,5 +1,6 @@
-    @font-face { font-family: Inconsolata; font-weight: normal; src: url('/global/fonts/Inconsolata-Regular.ttf'); }
-@font-face { font-family: Inconsolata Bold; font-weight: bold; src: url('/global/fonts/Inconsolata-Bold.ttf'); }
+@font-face { font-family: Inconsolata; font-weight: normal; src: url('/global/fonts/Inconsolata-Regular.ttf'); }
+@font-face { font-family: IBM Plex Mono; font-weight: normal; src: url('/global/fonts/IBMPlexMono-Regular.ttf'); }
+@font-face { font-family: IBM Plex Sans; font-weight: normal; src: url('/global/fonts/IBMPlexSans-Variable.ttf'); }
 
 :root {
     --background-color-primary: #121212;
@@ -14,26 +15,30 @@
 a { color: var(--color-secondary); }
 a:hover { color: #0177fe; }
 a:visited { color: #fe36f7; }
-h1 { font-family: Inconsolata; font-size: 2rem; text-align: center; }
-h2 { font-family: Inconsolata; font-size: 1.5rem; }
-h3 { font-family: Inconsolata; font-size: 1.25rem; }
-html, body, footer { background-color: var(--background-color-primary); color: var(--color-primary-text); font-family: Inconsolata; font-size: 1rem; margin: 0; padding: 0; }
+h1 { font-family: IBM Plex Mono; font-size: 2rem; font-weight: 500; letter-spacing: -0.01em; line-height: 1.25; }
+h2 { font-family: IBM Plex Mono; font-size: 1.5rem; font-weight: 500; letter-spacing: 0em; line-height: 1.33; }
+h3 { font-family: IBM Plex Mono; font-size: 1.25rem; font-weight: 600; letter-spacing: 0em; line-height: 1.33; }
+html, body, footer { background-color: var(--background-color-primary); color: var(--color-primary-text); font-family: IBM Plex Sans; font-size: 1rem; font-weight: 400; letter-spacing: 0.01em; line-height: 1.5; margin: 0; padding: 0; }
 
 .bar { background-color: #ffffff; display: block; height: 0.1875rem; margin: 0.3125rem auto; width: 1.5625rem; }
 
 .carousel-button { background-color: var(--color-primary); border: 2px solid var(--color-primary-text); border-radius: 10px; color: var(--color-primary-text); cursor: pointer; display: block; font-family: Inconsolata; font-size: 1.5rem; height: 3rem; width: 3rem; }
 
+.display-title { font-family: IBM Plex Mono; font-size: 3.5rem; font-weight: 500; letter-spacing: -0.02em; line-height: 1.14 ; text-align: center; }
+
 .footer { background-color: #000000; border-top: 2px solid var(--color-primary); padding: 0.1rem; text-align: center; }
 .footer-text { color: var(--color-primary-text); font-size: 1rem; }
 
-.item-board-card { align-items: center; background-color: var(--color-01db-elevation); justify-items: center; padding: 1rem; text-align: center;  height: 21rem; width: 21rem; }
+.item-board-card { align-items: center; background-color: var(--color-01db-elevation); border-radius: 0.75rem; justify-items: center; padding: 1rem; text-align: center;  height: 21rem; width: 21rem; }
 .item-board-card img { clip-path: circle(); height: 15rem; width: 15rem; }
 .item-board-card-past { align-items: center; background-color: var(--color-01db-elevation); justify-items: center; padding: 1rem; text-align: center; width: 15rem; }
 .item-board-card-past img { clip-path: circle(); height: 10rem; width: 10rem; }
-.item-board-current { align-items: center; display: flex; flex-direction: row; flex-wrap: wrap; gap: 1.5rem; justify-content: space-evenly; }
+.item-board-current { align-items: center; display: flex; flex-direction: row; flex-wrap: wrap; gap: 1rem; justify-content: center; }
 .item-board-officers p { text-align: center; }
 .item-board-officers h3 { text-align: center; }
 .item-board-past { align-items: center; display: flex; flex-direction: row; flex-wrap: wrap; gap: 1.5rem; justify-content: space-evenly; }
+.item-board-title { font-size: 1.25rem; font-weight: 500; letter-spacing: 0em; line-height: 1.33; }
+.item-board-role { color: var(--color-primary); font-size: 1rem; font-weight: 500; letter-spacing: 0em; line-height: 1.33; }
 .item-carousel { display: flex; gap: 1.5rem; overflow-x: auto; scrollbar-width: none; scroll-behavior: smooth; scroll-snap-type: x mandatory; width: 100%; }
 .item-carousel-slide { background-color: var(--color-02db-elevation); flex: 0 0 calc((100% - (1.5rem * 2)) / 3); height: 20rem; justify-items: center; scroll-snap-align: start; width:33.3%; }
 .item-carousel-slide img { display: block; height: 100%; object-fit: cover; width: auto; }
@@ -47,7 +52,6 @@ html, body, footer { background-color: var(--background-color-primary); color: v
 .item-partners img { object-fit: contain; width: 10rem; }
 .item-partners-title { text-align: center; }
 .item-text { background-color: var(--color-01db-elevation); display: block; grid-area: item; padding: 1rem; text-align: center; }
-.item-title-board { text-align: center; }
 
 .nav-hamburger { display: none; cursor: pointer; padding: 0.5rem; }
 .nav-hamburger.active .bar:nth-child(1) { opacity: 0; }
@@ -65,7 +69,8 @@ html, body, footer { background-color: var(--background-color-primary); color: v
 .nav-trigger { cursor: pointer; padding: 0.5rem; }
 
 .section-carousel { display: flex; align-items: center; gap: 1.5rem; }
-.section-page { display: flex; flex-direction: column; gap: 1.5rem; margin: auto; max-width: var(--max-width-content); padding: 1.5rem; }
+.section-footer { display: flex; gap: 1.5rem; justify-content: center; padding: 1rem; }
+.section-page { display: flex; flex-direction: column; gap: 1.5rem; margin: auto; max-width: var(--max-width-content); padding: 1.5rem; text-align: center; }
 .section-hero { background-color: #000000; border-bottom: 2px solid var(--color-primary); justify-items: center; padding: 2rem; text-align: center; }
 .section-image-right { display: grid; gap: 1.5rem; grid-template-areas: "item image"; grid-template-columns: 1fr 1fr; }
 .section-image-left { display: grid; gap: 1.5rem; grid-template-areas: "image item"; grid-template-columns: 1fr 1fr; }
