@@ -6,7 +6,8 @@ const locations = {
     "titelan": "/titelan",
     "students": "/students",
     "board": "/board",
-    "contact": "/contact"
+    "contact": "/contact",
+    "rules": "/rules"
 };
 
 // Toggle active when hamburger is clicked

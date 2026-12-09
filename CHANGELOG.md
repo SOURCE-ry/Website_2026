@@ -2,6 +2,32 @@
 
 Brief information what was added, removed or changed each day to keep track.
 
+## 09/12/2026
+
+### Added
+
+- pages/rules/index.html
+- TiTeLAN photos
+
+### Changed
+- style.css
+    - Modified styling for contact page
+- contact/index.html
+    - Added business ID
+    - Added maps
+- students/index.html
+    - Added advocacy section
+- nginx.conf
+    - Added routing for /rules and /en/rules
+    - Changed order to represent the order of the pages in the navbar
+- en.json and fi.json
+    - Added translations for contact page
+    - Added translations for students page
+    - Added translations for rules page
+    - Added translations for TiTeLAN page
+- navbar.html
+    - Added rules link to navbar
+
 ## 08/12/2016
 
 ### Added
