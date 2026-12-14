@@ -2,6 +2,38 @@
 
 Brief information what was added, removed or changed each day to keep track.
 
+## 14/12/2026
+
+### Added
+
+- discord.png
+- instagram.png
+- linkedin.png
+- telegram.png
+
+### Changed
+
+- style.css
+    - Added styling for social media links in footer
+    - Rounded corners
+    - Changed scrollbar styling
+    - Changed officers to two columns
+- footer.html
+    - Added social media links to footer
+- titelan/index.html
+    - Added description of TiTeLAN
+    - added past TiTeLAN events
+- board/index.html
+    - Changed current board to 2027 board
+    - Added 2026 board to past boards
+-evetnts/index.html
+    - Changed titles
+    - Started layout
+- en.json and fi.json
+    - Added translations for TiTeLAN page
+    - Added translations for 2027 board
+    - Added translations for Events page
+
 ## 09/12/2026
 
 ### Added
