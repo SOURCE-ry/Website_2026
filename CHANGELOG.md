@@ -2,6 +2,36 @@
 
 Brief information what was added, removed or changed each day to keep track.
 
+## 15/12/2026
+
+### Added
+
+- anniversary10.png
+- anniversary6.png
+- ilry.png
+- oaj.png
+- solita.png
+- tool.png
+- belt.png
+- patch.png
+- ribbon.png
+
+### Changed
+
+- style.css
+    - Added styling for events page
+    - Added styling for anniversary events
+- events/index.html
+    - Added anniversary events to events page
+    - Added excursion to events page
+- students/index.html
+    - Added better products section
+- /index.html
+    - Removed broken carousel section
+- en.json and fi.json
+    - Added translations events page
+    - Added translations for students page
+
 ## 14/12/2026
 
 ### Added
