@@ -2,6 +2,26 @@
 
 Brief information what was added, removed or changed each day to keep track.
 
+## 16/12/2026
+
+### Added
+
+- sourcename.png
+
+### Changed
+
+- style.css
+    - Added block style title
+    - Fixed image centering
+    - Fixed hero
+- all index.html
+    - Added consistent styling across pages
+- partners/index.html
+    - Changed partners to tiles
+- index.html
+    - Changed picture
+    - Made hero fit in mobile view
+
 ## 15/12/2026
 
 ### Added
